@@ -22,22 +22,10 @@ const filterByDexID = (input, pokemon, regionFilter) => {
     if (input === '') return true;
     if (isNaN(input)) return false;
     const id = parseInt(input);
-    const { kanto_dex, johto_dex, hoenn_dex, sinnoh_dex, unova_dex } = getPokeDexIDs(pokemon.id);
-    switch (regionFilter) {
-        case 1:
-            return kanto_dex === id;
-        case 2:
-            return johto_dex === id;
-        case 3:
-            return hoenn_dex === id;
-        case 4:
-            return sinnoh_dex === id;
-        case 5:
-            return unova_dex === id;
-        default:
-            return pokemon.id === id || kanto_dex === id || johto_dex === id || hoenn_dex === id || sinnoh_dex === id || unova_dex === id;
-    }
+    if (regionFilter)
+        return getPokeDexID(pokemon.id, regionFilter) === id;
 
+    return pokemon.id === id || Object.values(getPokeDexIDs(pokemon.id)).includes(id);
 }
 
 const filterByEggGroup = (eggGroup, pokemon) => {
