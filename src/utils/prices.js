@@ -1,6 +1,7 @@
 import axios from 'axios';
 import apiItems from '../data/apiItems.json';
 import { getItemInfo, getItemName, getItemDescription } from '../utils/items';
+import { fetchItems, toLegacyItem } from './pricesApi';
 
 const BASE_URL = "https://apis.fiereu.de/pokemmoprices/v1";
 
@@ -49,9 +50,9 @@ export const prices = {
 
     getAllItems: async function () {
         try {
-            const { data } = await axios.get(`${BASE_URL}/items`);
+            const data = await fetchItems();
 
-            const transformedData = data.map(item => prices.transformNewApiItem(item));
+            const transformedData = data.map(item => prices.transformNewApiItem(toLegacyItem(item)));
 
             cache.getAllItems = transformedData;
             return transformedData;
@@ -66,8 +67,8 @@ export const prices = {
             if (cache.getAllItemsDesc.length)
                 return cache.getAllItemsDesc;
 
-            const { data } = await axios.get(`${BASE_URL}/items`);
-            const transformedData = data.map(item => prices.transformNewApiItem(item));
+            const data = await fetchItems();
+            const transformedData = data.map(item => prices.transformNewApiItem(toLegacyItem(item)));
 
             cache.getAllItemsDesc = transformedData;
             return transformedData;
