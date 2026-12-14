@@ -49,33 +49,13 @@ const filterPokedex = (filters, t) => {
     return POKEMON
         .filter(pokemon => {
             if (filters.region) {
-                // get the dex id for the region
-                const { kanto_dex, johto_dex, hoenn_dex, sinnoh_dex, unova_dex } = getPokeDexIDs(pokemon.id);
-                // if the pokemon doesn't have the dex id or 0, filter it out
-                switch(filters.region) {
-                    case "kanto":
-                        if (!kanto_dex)
-                            return false;
-                        break;
-                    case "johto":
-                        if (!johto_dex)
-                            return false;
-                        break;
-                    case "hoenn":
-                        if (!hoenn_dex)
-                            return false;
-                        break;
-                    case "sinnoh":
-                        if (!sinnoh_dex)
-                            return false;
-                        break;
-                    case "unova":
-                        if (!unova_dex)
-                            return false;
-                        break;
-                    default:
-                        break;
-                }
+                // PokeMMO adds wild encounters for pokemon outside a region's dex, e.g. Breloom in Sinnoh.
+                const hasDexNumberInRegion = Boolean(getPokeDexID(pokemon.id, filters.region));
+                const hasLocationInRegion = pokemon.locations.some(
+                    loc => loc.region_name.toLowerCase() === filters.region.toLowerCase()
+                );
+                if (!hasDexNumberInRegion && !hasLocationInRegion)
+                    return false;
             }
             
             let hasNoLocations = !pokemon.locations.length;
