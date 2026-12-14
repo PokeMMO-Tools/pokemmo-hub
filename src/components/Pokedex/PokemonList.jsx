@@ -22,22 +22,10 @@ const filterByDexID = (input, pokemon, regionFilter) => {
     if (input === '') return true;
     if (isNaN(input)) return false;
     const id = parseInt(input);
-    const { kanto_dex, johto_dex, hoenn_dex, sinnoh_dex, unova_dex } = getPokeDexIDs(pokemon.id);
-    switch (regionFilter) {
-        case 1:
-            return kanto_dex === id;
-        case 2:
-            return johto_dex === id;
-        case 3:
-            return hoenn_dex === id;
-        case 4:
-            return sinnoh_dex === id;
-        case 5:
-            return unova_dex === id;
-        default:
-            return pokemon.id === id || kanto_dex === id || johto_dex === id || hoenn_dex === id || sinnoh_dex === id || unova_dex === id;
-    }
+    if (regionFilter)
+        return getPokeDexID(pokemon.id, regionFilter) === id;
 
+    return pokemon.id === id || Object.values(getPokeDexIDs(pokemon.id)).includes(id);
 }
 
 const filterByEggGroup = (eggGroup, pokemon) => {
@@ -49,33 +37,13 @@ const filterPokedex = (filters, t) => {
     return POKEMON
         .filter(pokemon => {
             if (filters.region) {
-                // get the dex id for the region
-                const { kanto_dex, johto_dex, hoenn_dex, sinnoh_dex, unova_dex } = getPokeDexIDs(pokemon.id);
-                // if the pokemon doesn't have the dex id or 0, filter it out
-                switch(filters.region) {
-                    case "kanto":
-                        if (!kanto_dex)
-                            return false;
-                        break;
-                    case "johto":
-                        if (!johto_dex)
-                            return false;
-                        break;
-                    case "hoenn":
-                        if (!hoenn_dex)
-                            return false;
-                        break;
-                    case "sinnoh":
-                        if (!sinnoh_dex)
-                            return false;
-                        break;
-                    case "unova":
-                        if (!unova_dex)
-                            return false;
-                        break;
-                    default:
-                        break;
-                }
+                // PokeMMO adds wild encounters for pokemon outside a region's dex, e.g. Breloom in Sinnoh.
+                const hasDexNumberInRegion = Boolean(getPokeDexID(pokemon.id, filters.region));
+                const hasLocationInRegion = pokemon.locations.some(
+                    loc => loc.region_name.toLowerCase() === filters.region.toLowerCase()
+                );
+                if (!hasDexNumberInRegion && !hasLocationInRegion)
+                    return false;
             }
             
             let hasNoLocations = !pokemon.locations.length;
@@ -122,20 +90,15 @@ const filterPokedex = (filters, t) => {
         })
 }
 
+const regionalDexOrder = (pokemonId, region) => getPokeDexID(pokemonId, region) || Infinity;
+
 const sortPokedex = (pokedex, region) => {
-    switch (region) {
-        case "kanto":
-        case "johto":
-        case "hoenn":
-        case "sinnoh":
-        case "unova":
-            pokedex.sort((a, b) => getPokeDexID(a.id, region) - getPokeDexID(b.id, region));
-            break;
-        default:
-            pokedex.sort((a, b) => a.id - b.id);
-            break;
-    }
-    return pokedex;
+    if (!region)
+        return pokedex.sort((a, b) => a.id - b.id);
+
+    return pokedex.sort((a, b) =>
+        regionalDexOrder(a.id, region) - regionalDexOrder(b.id, region) || a.id - b.id
+    );
 }
 
 export const PokemonList = ({ sprites }) => {
