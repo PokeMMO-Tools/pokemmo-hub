@@ -102,20 +102,15 @@ const filterPokedex = (filters, t) => {
         })
 }
 
+const regionalDexOrder = (pokemonId, region) => getPokeDexID(pokemonId, region) || Infinity;
+
 const sortPokedex = (pokedex, region) => {
-    switch (region) {
-        case "kanto":
-        case "johto":
-        case "hoenn":
-        case "sinnoh":
-        case "unova":
-            pokedex.sort((a, b) => getPokeDexID(a.id, region) - getPokeDexID(b.id, region));
-            break;
-        default:
-            pokedex.sort((a, b) => a.id - b.id);
-            break;
-    }
-    return pokedex;
+    if (!region)
+        return pokedex.sort((a, b) => a.id - b.id);
+
+    return pokedex.sort((a, b) =>
+        regionalDexOrder(a.id, region) - regionalDexOrder(b.id, region) || a.id - b.id
+    );
 }
 
 export const PokemonList = ({ sprites }) => {
