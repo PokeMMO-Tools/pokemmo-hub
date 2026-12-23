@@ -1,17 +1,42 @@
 import axios from 'axios';
 import apiItems from '../data/apiItems.json';
 import { getItemInfo, getItemName, getItemDescription } from '../utils/items';
+import { fetchItems, loadHistory, toLegacyItem, toSeries } from './pricesApi';
 
-const BASE_URL = "https://apis.fiereu.de/pokemmoprices/v1";
+const HISTORY_TTL_MS = 180000;
 
 const cache = {
     getAllItems: [],
     getAllItemsDesc: [],
     getNewestItems: [],
-    getItem: {},
-    getItemQuantity: {},
-    getItemConstraint: {}
+    history: {}
 };
+
+const loadCachedHistory = (itemId, range) => {
+    const key = `${itemId}:${range}`;
+    const cached = cache.history[key];
+    if (cached && Date.now() - cached.loadedAt < HISTORY_TTL_MS)
+        return cached.points;
+
+    const points = loadHistory(itemId, range);
+    cache.history[key] = { points, loadedAt: Date.now() };
+    points.catch(() => delete cache.history[key]);
+    return points;
+}
+
+const loadPriceSeries = async (itemId, range, metric, source) => {
+    try {
+        const points = await loadCachedHistory(itemId, range);
+        source?.token?.throwIfRequested();
+        return toSeries(points, metric);
+    } catch (error) {
+        if (error.code === "ERR_CANCELED")
+            return error;
+
+        console.log(error);
+        return [];
+    }
+}
 
 export const prices = {
     cancelToken: axios.CancelToken,
@@ -49,9 +74,9 @@ export const prices = {
 
     getAllItems: async function () {
         try {
-            const { data } = await axios.get(`${BASE_URL}/items`);
+            const data = await fetchItems();
 
-            const transformedData = data.map(item => prices.transformNewApiItem(item));
+            const transformedData = data.map(item => prices.transformNewApiItem(toLegacyItem(item)));
 
             cache.getAllItems = transformedData;
             return transformedData;
@@ -66,8 +91,8 @@ export const prices = {
             if (cache.getAllItemsDesc.length)
                 return cache.getAllItemsDesc;
 
-            const { data } = await axios.get(`${BASE_URL}/items`);
-            const transformedData = data.map(item => prices.transformNewApiItem(item));
+            const data = await fetchItems();
+            const transformedData = data.map(item => prices.transformNewApiItem(toLegacyItem(item)));
 
             cache.getAllItemsDesc = transformedData;
             return transformedData;
@@ -100,142 +125,15 @@ export const prices = {
     },
 
 
-    getItem: async function (itemId, source = false) {
-        try {
-            const { data } = await axios.get(`${BASE_URL}/graph/items/${itemId}/min`, {
-                cancelToken: source?.token
-            });
-
-            if (!data || !Array.isArray(data)) {
-                const currentData = await axios.get(`${BASE_URL}/graph/items/${itemId}/min`);
-                const transformedItem = this.transformNewApiItem(currentData.data);
-
-                const mockHistoricalData = [{
-                    x: Date.now(),
-                    y: transformedItem.price
-                }];
-
-                cache.getItem = { ...cache.getItem, [itemId]: mockHistoricalData };
-                return mockHistoricalData;
-            }
-
-            const items = data.map(item => ({ ...item, x: item.x * 1000 }));
-            cache.getItem = { ...cache.getItem, [itemId]: items };
-            return items;
-
-        } catch (error) {
-            if (error.code === "ERR_CANCELED")
-                return error;
-
-            console.log('Historical data not available, using current data:', error);
-
-            try {
-                const { data } = await axios.get(`${BASE_URL}/items`);
-                const item = data.find(i => i.item_id === itemId);
-
-                if (item) {
-                    const mockData = [{
-                        x: Date.now(),
-                        y: item.price
-                    }];
-                    cache.getItem = { ...cache.getItem, [itemId]: mockData };
-                    return mockData;
-                }
-            } catch (fallbackError) {
-                console.log('Fallback also failed:', fallbackError);
-            }
-
-            return [];
-        }
+    getItem: function (itemId, source = false) {
+        return loadPriceSeries(itemId, 'all', 'minPrice', source);
     },
 
-    getItemConstraint: async function (itemId, constraintDays, source = false) {
-        try {
-            if (cache.getItemConstraint[itemId]?.[constraintDays])
-                return cache.getItemConstraint[itemId][constraintDays];
-
-            const { data } = await axios.get(`https://apis.fiereu.de/pokemmoprices/v1/graph/items/${itemId}/min`, {
-                cancelToken: source?.token
-            });
-
-            if (!data || !Array.isArray(data)) {
-                return await this.getItem(itemId, source);
-            }
-
-            const now = Date.now();
-            const cutoffTime = now - (constraintDays * 24 * 60 * 60 * 1000); // Convert days to milliseconds
-
-            const filteredItems = data.filter(item => {
-                const itemTime = item.x * 1000;
-                return itemTime >= cutoffTime;
-            });
-
-            const items = filteredItems.map(item => ({ ...item, x: item.x * 1000 }));
-
-            if (!cache.getItemConstraint[itemId]) cache.getItemConstraint[itemId] = {};
-            cache.getItemConstraint[itemId][constraintDays] = items;
-
-            return items;
-        } catch (error) {
-            if (error.code === "ERR_CANCELED")
-                return error;
-
-            console.log('New API endpoint not available, falling back to basic item data');
-            return await this.getItem(itemId, source);
-        }
+    getItemConstraint: function (itemId, constraintDays, source = false) {
+        return loadPriceSeries(itemId, `${constraintDays}d`, 'minPrice', source);
     },
 
-    getItemQuantity: async function (itemId, source = false) {
-        try {
-            if (cache.getItemQuantity[itemId])
-                return cache.getItemQuantity[itemId];
-
-            const { data } = await axios.get(`${BASE_URL}/graph/items/${itemId}/quantity`, {
-                cancelToken: source?.token
-            });
-
-            if (!data || !Array.isArray(data)) {
-                const allItems = await this.getAllItems();
-                const item = allItems.find(i => i.i === itemId);
-
-                if (item) {
-                    const mockQuantityData = [{
-                        x: Date.now(),
-                        y: item.quantity
-                    }];
-                    cache.getItemQuantity[itemId] = mockQuantityData;
-                    return mockQuantityData;
-                }
-                return [];
-            }
-
-            const items = data.map(item => ({ ...item, x: item.x * 1000 }));
-            cache.getItemQuantity[itemId] = items;
-            return items;
-
-        } catch (error) {
-            if (error.code === "ERR_CANCELED")
-                return error;
-
-            console.log('Quantity history not available, using current data');
-
-            try {
-                const allItems = await this.getAllItems();
-                const item = allItems.find(i => i.i === itemId);
-
-                if (item) {
-                    const mockData = [{
-                        x: Date.now(),
-                        y: item.quantity
-                    }];
-                    cache.getItemQuantity[itemId] = mockData;
-                    return mockData;
-                }
-            } catch (fallbackError) {
-                console.log('Quantity fallback failed:', fallbackError);
-            }
-
-            return [];
-        }
+    getItemQuantity: function (itemId, source = false) {
+        return loadPriceSeries(itemId, 'all', 'quantity', source);
     }
 }

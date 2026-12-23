@@ -1,7 +1,7 @@
 // gatsby-node.js
 
-const fetch = require('node-fetch');
 const { getItemInfo, getPokemmoID } = require('./src/utils/items');
+const { fetchItems, toLegacyItem } = require('./src/utils/pricesApi');
 import itemsData from './src/data/pokemmo/item_lookup.json'
 
 
@@ -38,10 +38,7 @@ const getItemDescription = (id) => {
 exports.sourceNodes = async ({ actions, createContentDigest, createNodeId }) => {
     const { createNode } = actions;
 
-    const response = await fetch(
-        `https://apis.fiereu.de/pokemmoprices/v1/items` // https://pokemmoprices.com/api/v2/items/all
-    );
-    const data = await response.json();
+    const data = (await fetchItems()).map(toLegacyItem);
 
     data.forEach((item) => {
         let item_pokemmo_id = getPokemmoID(item.item_id)
