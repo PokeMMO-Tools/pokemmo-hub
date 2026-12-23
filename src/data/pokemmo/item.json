@@ -22071,5 +22071,605 @@
     "es_name": "",
     "region": 6,
     "sale_pokeyen": 0
+  },
+  {
+    "buy_bp": 0,
+    "buy_coin": 0,
+    "buy_pokeyen": 0,
+    "buy_rp": 0,
+    "category": 6,
+    "description": {
+      "en": "A cosmetic item which can be used to modify your appearance",
+      "zh": "改变角色外貌的道具"
+    },
+    "dex": 3812,
+    "id": 2334,
+    "key": "leek",
+    "name": "大葱",
+    "en_name": "Leek",
+    "fr_name": "",
+    "es_name": "",
+    "region": 6,
+    "sale_pokeyen": 0
+  },
+  {
+    "buy_bp": 0,
+    "buy_coin": 0,
+    "buy_pokeyen": 0,
+    "buy_rp": 0,
+    "category": 5,
+    "description": {
+      "en": "Under wraps. Use to assign this particle to a Pokémon. Consumed upon use",
+      "zh": "封存之中。使用即可装备给宝可梦。一次性消耗品"
+    },
+    "dex": 1341,
+    "id": 2335,
+    "key": "sarcophagus-particle-effect",
+    "name": "灵棺质子",
+    "en_name": "Sarcophagus Particle Effect",
+    "fr_name": "",
+    "es_name": "",
+    "region": 6,
+    "sale_pokeyen": 0
+  },
+  {
+    "buy_bp": 0,
+    "buy_coin": 0,
+    "buy_pokeyen": 0,
+    "buy_rp": 0,
+    "category": 5,
+    "description": {
+      "en": "Under wraps. Use to assign this particle to a Pokémon. Consumed upon use",
+      "zh": "封存之中。使用即可装备给宝可梦。一次性消耗品"
+    },
+    "dex": 1342,
+    "id": 2336,
+    "key": "shiny-sarcophagus-particle-effect",
+    "name": "闪光灵棺质子",
+    "en_name": "Shiny Sarcophagus Particle Effect",
+    "fr_name": "",
+    "es_name": "",
+    "region": 6,
+    "sale_pokeyen": 0
+  },
+  {
+    "buy_bp": 0,
+    "buy_coin": 0,
+    "buy_pokeyen": 0,
+    "buy_rp": 0,
+    "category": 4,
+    "description": {
+      "en": "A mysterious Dusk Ball which contains an unknown reward. It has a high base chance to contain a Shiny Pokémon (1/6,000). The Shiny rate increases by 15% during the 2026 Halloween Event. Exclusive to Halloween 2026",
+      "zh": "装着未知奖励的神秘黑暗球。1/6000基础闪率开出闪光宝可梦。闪率在2026万圣节期间增加15%。2026万圣节特有"
+    },
+    "dex": 1904,
+    "id": 2337,
+    "key": "mysterious-dusk-ball",
+    "name": "神秘黑暗球",
+    "en_name": "Mysterious Dusk Ball",
+    "fr_name": "",
+    "es_name": "",
+    "region": 6,
+    "sale_pokeyen": 0
+  },
+  {
+    "buy_bp": 0,
+    "buy_coin": 0,
+    "buy_pokeyen": 0,
+    "buy_rp": 0,
+    "category": 4,
+    "description": {
+      "en": "A scary looking goodie bag which contains an unknown reward. May contain exclusive items for Halloween 2026. Use to open",
+      "zh": "装着神秘奖励的惊悚礼袋。可能含有2026万圣节独家物品。使用后打开"
+    },
+    "dex": 1905,
+    "id": 2338,
+    "key": "goodie-bag",
+    "name": "万圣节礼袋",
+    "en_name": "Goodie Bag",
+    "fr_name": "",
+    "es_name": "",
+    "region": 6,
+    "sale_pokeyen": 0
+  },
+  {
+    "buy_bp": 0,
+    "buy_coin": 0,
+    "buy_pokeyen": 0,
+    "buy_rp": 0,
+    "category": 4,
+    "description": {
+      "en": "A scary looking goodie bag which contains an unknown reward. May contain exclusive items for Halloween 2026. Use to open",
+      "zh": "装着神秘奖励的惊悚礼袋。可能含有2026万圣节独家物品。使用后打开"
+    },
+    "dex": 1906,
+    "id": 2339,
+    "key": "pumpking-goodie-bag",
+    "name": "南瓜王礼袋",
+    "en_name": "Pumpking Goodie Bag",
+    "fr_name": "",
+    "es_name": "",
+    "region": 6,
+    "sale_pokeyen": 0
+  },
+  {
+    "buy_bp": 0,
+    "buy_coin": 0,
+    "buy_pokeyen": 0,
+    "buy_rp": 0,
+    "category": 4,
+    "description": {
+      "en": "A strange box which contains an unknown reward. May contain exclusive items for Halloween 2026. Use to open",
+      "zh": "装着未知奖励的神秘的箱子。可能含有2026万圣节独家物品。使用后打开"
+    },
+    "dex": 1907,
+    "id": 2340,
+    "key": "halloween-mystery-box",
+    "name": "万圣神秘盒子",
+    "en_name": "Halloween Mystery Box",
+    "fr_name": "",
+    "es_name": "",
+    "region": 6,
+    "sale_pokeyen": 0
+  },
+  {
+    "buy_bp": 0,
+    "buy_coin": 0,
+    "buy_pokeyen": 0,
+    "buy_rp": 0,
+    "category": 6,
+    "description": {
+      "en": "A cosmetic item which can be used to modify your appearance",
+      "zh": "改变角色外貌的道具"
+    },
+    "dex": 2568,
+    "id": 2341,
+    "key": "banshee-hair",
+    "name": "报丧女妖发",
+    "en_name": "Banshee Hair",
+    "fr_name": "",
+    "es_name": "",
+    "region": 6,
+    "sale_pokeyen": 0
+  },
+  {
+    "buy_bp": 0,
+    "buy_coin": 0,
+    "buy_pokeyen": 0,
+    "buy_rp": 0,
+    "category": 6,
+    "description": {
+      "en": "A cosmetic item which can be used to modify your appearance",
+      "zh": "改变角色外貌的道具"
+    },
+    "dex": 2569,
+    "id": 2342,
+    "key": "evil-eye-flow",
+    "name": "邪眼飘逸",
+    "en_name": "Evil Eye Flow",
+    "fr_name": "",
+    "es_name": "",
+    "region": 6,
+    "sale_pokeyen": 0
+  },
+  {
+    "buy_bp": 0,
+    "buy_coin": 0,
+    "buy_pokeyen": 0,
+    "buy_rp": 0,
+    "category": 6,
+    "description": {
+      "en": "A cosmetic item which can be used to modify your appearance",
+      "zh": "改变角色外貌的道具"
+    },
+    "dex": 2570,
+    "id": 2343,
+    "key": "sorceror-s-hair-eyeband",
+    "name": "咒术长发与眼罩",
+    "en_name": "Sorceror's Hair & Eyeband",
+    "fr_name": "",
+    "es_name": "",
+    "region": 6,
+    "sale_pokeyen": 0
+  },
+  {
+    "buy_bp": 0,
+    "buy_coin": 0,
+    "buy_pokeyen": 0,
+    "buy_rp": 0,
+    "category": 6,
+    "description": {
+      "en": "A cosmetic item which can be used to modify your appearance",
+      "zh": "改变角色外貌的道具"
+    },
+    "dex": 3391,
+    "id": 2344,
+    "key": "floating-hitodama",
+    "name": "幽魂火",
+    "en_name": "Floating Hitodama",
+    "fr_name": "",
+    "es_name": "",
+    "region": 6,
+    "sale_pokeyen": 0
+  },
+  {
+    "buy_bp": 0,
+    "buy_coin": 0,
+    "buy_pokeyen": 0,
+    "buy_rp": 0,
+    "category": 6,
+    "description": {
+      "en": "A cosmetic item which can be used to modify your appearance",
+      "zh": "改变角色外貌的道具"
+    },
+    "dex": 3726,
+    "id": 2345,
+    "key": "catrina-dress",
+    "name": "卡特里娜裙",
+    "en_name": "Catrina Dress",
+    "fr_name": "",
+    "es_name": "",
+    "region": 6,
+    "sale_pokeyen": 0
+  },
+  {
+    "buy_bp": 0,
+    "buy_coin": 0,
+    "buy_pokeyen": 0,
+    "buy_rp": 0,
+    "category": 6,
+    "description": {
+      "en": "A cosmetic item which can be used to modify your appearance",
+      "zh": "改变角色外貌的道具"
+    },
+    "dex": 3728,
+    "id": 2346,
+    "key": "teddy-bear-costume",
+    "name": "泰迪熊装",
+    "en_name": "Teddy Bear Costume",
+    "fr_name": "",
+    "es_name": "",
+    "region": 6,
+    "sale_pokeyen": 0
+  },
+  {
+    "buy_bp": 0,
+    "buy_coin": 0,
+    "buy_pokeyen": 0,
+    "buy_rp": 0,
+    "category": 6,
+    "description": {
+      "en": "A cosmetic item which can be used to modify your appearance",
+      "zh": "改变角色外貌的道具"
+    },
+    "dex": 3729,
+    "id": 2347,
+    "key": "evil-eye-cloak",
+    "name": "邪眼袍",
+    "en_name": "Evil Eye Cloak",
+    "fr_name": "",
+    "es_name": "",
+    "region": 6,
+    "sale_pokeyen": 0
+  },
+  {
+    "buy_bp": 0,
+    "buy_coin": 0,
+    "buy_pokeyen": 0,
+    "buy_rp": 0,
+    "category": 6,
+    "description": {
+      "en": "A cosmetic item which can be used to modify your appearance",
+      "zh": "改变角色外貌的道具"
+    },
+    "dex": 3813,
+    "id": 2348,
+    "key": "catrina-fan",
+    "name": "卡特里娜扇",
+    "en_name": "Catrina Fan",
+    "fr_name": "",
+    "es_name": "",
+    "region": 6,
+    "sale_pokeyen": 0
+  },
+  {
+    "buy_bp": 0,
+    "buy_coin": 0,
+    "buy_pokeyen": 0,
+    "buy_rp": 1500,
+    "category": 6,
+    "description": {
+      "en": "A cosmetic item which can be used to modify your appearance",
+      "zh": "改变角色外貌的道具"
+    },
+    "dex": 4729,
+    "id": 2349,
+    "key": "dragon-king-s-head",
+    "name": "龙王头",
+    "en_name": "Dragon King's Head",
+    "fr_name": "",
+    "es_name": "",
+    "region": 6,
+    "sale_pokeyen": 0
+  },
+  {
+    "buy_bp": 0,
+    "buy_coin": 0,
+    "buy_pokeyen": 0,
+    "buy_rp": 0,
+    "category": 6,
+    "description": {
+      "en": "A cosmetic item which can be used to modify your appearance",
+      "zh": "改变角色外貌的道具"
+    },
+    "dex": 4733,
+    "id": 2353,
+    "key": "corvid-helmet",
+    "name": "乌鸦头盔",
+    "en_name": "Corvid Helmet",
+    "fr_name": "",
+    "es_name": "",
+    "region": 6,
+    "sale_pokeyen": 0
+  },
+  {
+    "buy_bp": 0,
+    "buy_coin": 0,
+    "buy_pokeyen": 0,
+    "buy_rp": 0,
+    "category": 6,
+    "description": {
+      "en": "A cosmetic item which can be used to modify your appearance",
+      "zh": "改变角色外貌的道具"
+    },
+    "dex": 4734,
+    "id": 2354,
+    "key": "goodnight-bear",
+    "name": "晚安熊",
+    "en_name": "Goodnight Bear",
+    "fr_name": "",
+    "es_name": "",
+    "region": 6,
+    "sale_pokeyen": 0
+  },
+  {
+    "buy_bp": 0,
+    "buy_coin": 0,
+    "buy_pokeyen": 0,
+    "buy_rp": 0,
+    "category": 6,
+    "description": {
+      "en": "A cosmetic item which can be used to modify your appearance",
+      "zh": "改变角色外貌的道具"
+    },
+    "dex": 4735,
+    "id": 2355,
+    "key": "bedtime-bunny",
+    "name": "睡前兔",
+    "en_name": "Bedtime Bunny",
+    "fr_name": "",
+    "es_name": "",
+    "region": 6,
+    "sale_pokeyen": 0
+  },
+  {
+    "buy_bp": 0,
+    "buy_coin": 0,
+    "buy_pokeyen": 0,
+    "buy_rp": 0,
+    "category": 6,
+    "description": {
+      "en": "A cosmetic item which can be used to modify your appearance",
+      "zh": "改变角色外貌的道具"
+    },
+    "dex": 4736,
+    "id": 2356,
+    "key": "cozy-chick",
+    "name": "萌萌鸡",
+    "en_name": "Cozy Chick",
+    "fr_name": "",
+    "es_name": "",
+    "region": 6,
+    "sale_pokeyen": 0
+  },
+  {
+    "buy_bp": 0,
+    "buy_coin": 0,
+    "buy_pokeyen": 0,
+    "buy_rp": 0,
+    "category": 6,
+    "description": {
+      "en": "A cosmetic item which can be used to modify your appearance",
+      "zh": "改变角色外貌的道具"
+    },
+    "dex": 4737,
+    "id": 2357,
+    "key": "snuggle-fox",
+    "name": "抱抱狐",
+    "en_name": "Snuggle Fox",
+    "fr_name": "",
+    "es_name": "",
+    "region": 6,
+    "sale_pokeyen": 0
+  },
+  {
+    "buy_bp": 0,
+    "buy_coin": 0,
+    "buy_pokeyen": 0,
+    "buy_rp": 0,
+    "category": 6,
+    "description": {
+      "en": "A cosmetic item which can be used to modify your appearance",
+      "zh": "改变角色外貌的道具"
+    },
+    "dex": 4738,
+    "id": 2358,
+    "key": "painted-skull",
+    "name": "彩绘骷髅",
+    "en_name": "Painted Skull",
+    "fr_name": "",
+    "es_name": "",
+    "region": 6,
+    "sale_pokeyen": 0
+  },
+  {
+    "buy_bp": 0,
+    "buy_coin": 0,
+    "buy_pokeyen": 0,
+    "buy_rp": 0,
+    "category": 6,
+    "description": {
+      "en": "A cosmetic item which can be used to modify your appearance",
+      "zh": "改变角色外貌的道具"
+    },
+    "dex": 4739,
+    "id": 2359,
+    "key": "novelty-axe",
+    "name": "搞怪战斧",
+    "en_name": "Novelty Axe",
+    "fr_name": "",
+    "es_name": "",
+    "region": 6,
+    "sale_pokeyen": 0
+  },
+  {
+    "buy_bp": 0,
+    "buy_coin": 0,
+    "buy_pokeyen": 0,
+    "buy_rp": 0,
+    "category": 6,
+    "description": {
+      "en": "A cosmetic item which can be used to modify your appearance",
+      "zh": "改变角色外貌的道具"
+    },
+    "dex": 4740,
+    "id": 2360,
+    "key": "novelty-arrow",
+    "name": "搞怪箭矢",
+    "en_name": "Novelty Arrow",
+    "fr_name": "",
+    "es_name": "",
+    "region": 6,
+    "sale_pokeyen": 0
+  },
+  {
+    "buy_bp": 0,
+    "buy_coin": 0,
+    "buy_pokeyen": 0,
+    "buy_rp": 0,
+    "category": 6,
+    "description": {
+      "en": "A cosmetic item which can be used to modify your appearance",
+      "zh": "改变角色外貌的道具"
+    },
+    "dex": 4741,
+    "id": 2361,
+    "key": "eerie-mask",
+    "name": "怪异面具",
+    "en_name": "Eerie Mask",
+    "fr_name": "",
+    "es_name": "",
+    "region": 6,
+    "sale_pokeyen": 0
+  },
+  {
+    "buy_bp": 0,
+    "buy_coin": 0,
+    "buy_pokeyen": 0,
+    "buy_rp": 0,
+    "category": 6,
+    "description": {
+      "en": "A cosmetic item which can be used to modify your appearance",
+      "zh": "改变角色外貌的道具"
+    },
+    "dex": 4742,
+    "id": 2362,
+    "key": "catrina-hat",
+    "name": "卡特里娜帽",
+    "en_name": "Catrina Hat",
+    "fr_name": "",
+    "es_name": "",
+    "region": 6,
+    "sale_pokeyen": 0
+  },
+  {
+    "buy_bp": 0,
+    "buy_coin": 0,
+    "buy_pokeyen": 0,
+    "buy_rp": 0,
+    "category": 6,
+    "description": {
+      "en": "A cosmetic item which can be used to modify your appearance",
+      "zh": "改变角色外貌的道具"
+    },
+    "dex": 4743,
+    "id": 2363,
+    "key": "candle-top-hat",
+    "name": "烛顶帽",
+    "en_name": "Candle Top Hat",
+    "fr_name": "",
+    "es_name": "",
+    "region": 6,
+    "sale_pokeyen": 0
+  },
+  {
+    "buy_bp": 0,
+    "buy_coin": 0,
+    "buy_pokeyen": 0,
+    "buy_rp": 0,
+    "category": 6,
+    "description": {
+      "en": "A cosmetic item which can be used to modify your appearance",
+      "zh": "改变角色外貌的道具"
+    },
+    "dex": 4744,
+    "id": 2364,
+    "key": "teddy-bear-hood",
+    "name": "泰迪熊兜帽",
+    "en_name": "Teddy Bear Hood",
+    "fr_name": "",
+    "es_name": "",
+    "region": 6,
+    "sale_pokeyen": 0
+  },
+  {
+    "buy_bp": 0,
+    "buy_coin": 0,
+    "buy_pokeyen": 0,
+    "buy_rp": 0,
+    "category": 6,
+    "description": {
+      "en": "A cosmetic item which can be used to modify your appearance",
+      "zh": "改变角色外貌的道具"
+    },
+    "dex": 4745,
+    "id": 2365,
+    "key": "tower-ghost",
+    "name": "塔灵",
+    "en_name": "Tower Ghost",
+    "fr_name": "",
+    "es_name": "",
+    "region": 6,
+    "sale_pokeyen": 0
+  },
+  {
+    "buy_bp": 0,
+    "buy_coin": 0,
+    "buy_pokeyen": 0,
+    "buy_rp": 0,
+    "category": 6,
+    "description": {
+      "en": "A cosmetic item which can be used to modify your appearance",
+      "zh": "改变角色外貌的道具"
+    },
+    "dex": 4746,
+    "id": 2366,
+    "key": "tv-head",
+    "name": "电视头",
+    "en_name": "TV Head",
+    "fr_name": "",
+    "es_name": "",
+    "region": 6,
+    "sale_pokeyen": 0
   }
 ]

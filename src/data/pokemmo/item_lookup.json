@@ -43913,14 +43913,14 @@
     },
     "1587": {
         "name": {
-            "en": "Mysterious Dusk Ball",
-            "cn": "神秘Dusk Ball",
-            "de": "Geheimnisvoller Finsterball",
-            "fr": "Sombre Ball Mystérieuse",
-            "it": "Scuro Ball Misteriosa",
-            "es": "Ocaso Ball Misteriosa",
-            "ja": "Mysterious ダークボール",
-            "tw": "神祕Dusk Ball"
+            "en": "Mysterious Dusk Ball (2025)",
+            "cn": "神秘Dusk Ball (2025)",
+            "de": "Geheimnisvoller Finsterball (2025)",
+            "fr": "Sombre Ball Mystérieuse (2025)",
+            "it": "Scuro Ball Misteriosa (2025)",
+            "es": "Ocaso Ball Misteriosa (2025)",
+            "ja": "Mysterious ダークボール (2025)",
+            "tw": "神祕Dusk Ball (2025)"
         },
         "description": {
             "en": "A mysterious Dusk Ball which contains\nan unknown reward. It has a high base\nchance to contain a Shiny Pokémon\n(1/6,000).",
@@ -43935,14 +43935,14 @@
     },
     "1588": {
         "name": {
-            "en": "Goodie Bag",
-            "cn": "万圣节礼袋",
-            "de": "Goodie Bag",
-            "fr": "Goodie Bag",
-            "it": "Goodie Bag",
-            "es": "Goodie Bag",
-            "ja": "Goodie Bag",
-            "tw": "万圣节礼袋"
+            "en": "Goodie Bag (2025)",
+            "cn": "万圣节礼袋 (2025)",
+            "de": "Goodie Bag (2025)",
+            "fr": "Goodie Bag (2025)",
+            "it": "Goodie Bag (2025)",
+            "es": "Goodie Bag (2025)",
+            "ja": "Goodie Bag (2025)",
+            "tw": "万圣节礼袋 (2025)"
         },
         "description": {
             "en": "A scary looking goodie bag which contains an unknown reward. May contain exclusive items for Halloween 2025. Use to open",
@@ -43957,14 +43957,14 @@
     },
     "1589": {
         "name": {
-            "en": "Pumpking Goodie Bag",
-            "cn": "南瓜王礼袋",
-            "de": "Pumpking Goodie Bag",
-            "fr": "Pumpking Goodie Bag",
-            "it": "Pumpking Goodie Bag",
-            "es": "Pumpking Goodie Bag",
-            "ja": "Pumpking Goodie Bag",
-            "tw": "南瓜王礼袋"
+            "en": "Pumpking Goodie Bag (2025)",
+            "cn": "南瓜王礼袋 (2025)",
+            "de": "Pumpking Goodie Bag (2025)",
+            "fr": "Pumpking Goodie Bag (2025)",
+            "it": "Pumpking Goodie Bag (2025)",
+            "es": "Pumpking Goodie Bag (2025)",
+            "ja": "Pumpking Goodie Bag (2025)",
+            "tw": "南瓜王礼袋 (2025)"
         },
         "description": {
             "en": "A scary looking goodie bag which contains an unknown reward. May contain exclusive items for Halloween 2025. Use to open",
@@ -43979,14 +43979,14 @@
     },
     "1590": {
         "name": {
-            "en": "Halloween Mystery Box",
-            "cn": "万圣神秘盒子",
-            "de": "Halloween Mystery Box",
-            "fr": "Halloween Mystery Box",
-            "it": "Halloween Mystery Box",
-            "es": "Halloween Mystery Box",
-            "ja": "Halloween Mystery Box",
-            "tw": "万圣神秘盒子"
+            "en": "Halloween Mystery Box (2025)",
+            "cn": "万圣神秘盒子 (2025)",
+            "de": "Halloween Mystery Box (2025)",
+            "fr": "Halloween Mystery Box (2025)",
+            "it": "Halloween Mystery Box (2025)",
+            "es": "Halloween Mystery Box (2025)",
+            "ja": "Halloween Mystery Box (2025)",
+            "tw": "万圣神秘盒子 (2025)"
         },
         "description": {
             "en": "A strange box which contains an unknown reward. May contain exclusive items for Halloween 2025. Use to open",
@@ -45747,6 +45747,666 @@
             "es": "Festive Lion Mask",
             "ja": "Festive Lion Mask",
             "tw": "舞狮面具"
+        },
+        "description": {
+            "en": "A cosmetic item which can be used to modify your appearance",
+            "cn": "改变角色外貌的道具",
+            "de": "A cosmetic item which can be used to modify your appearance",
+            "fr": "A cosmetic item which can be used to modify your appearance",
+            "it": "A cosmetic item which can be used to modify your appearance",
+            "es": "A cosmetic item which can be used to modify your appearance",
+            "ja": "A cosmetic item which can be used to modify your appearance",
+            "tw": "改变角色外貌的道具"
+        }
+    },
+    "3812": {
+        "name": {
+            "en": "Leek",
+            "cn": "大葱",
+            "de": "Leek",
+            "fr": "Leek",
+            "it": "Leek",
+            "es": "Leek",
+            "ja": "Leek",
+            "tw": "大葱"
+        },
+        "description": {
+            "en": "A cosmetic item which can be used to modify your appearance",
+            "cn": "改变角色外貌的道具",
+            "de": "A cosmetic item which can be used to modify your appearance",
+            "fr": "A cosmetic item which can be used to modify your appearance",
+            "it": "A cosmetic item which can be used to modify your appearance",
+            "es": "A cosmetic item which can be used to modify your appearance",
+            "ja": "A cosmetic item which can be used to modify your appearance",
+            "tw": "改变角色外貌的道具"
+        }
+    },
+    "1341": {
+        "name": {
+            "en": "Sarcophagus Particle Effect",
+            "cn": "灵棺质子",
+            "de": "Sarcophagus Particle Effect",
+            "fr": "Sarcophagus Particle Effect",
+            "it": "Sarcophagus Particle Effect",
+            "es": "Sarcophagus Particle Effect",
+            "ja": "Sarcophagus Particle Effect",
+            "tw": "灵棺质子"
+        },
+        "description": {
+            "en": "Under wraps. Use to assign this particle to a Pokémon. Consumed upon use",
+            "cn": "封存之中。使用即可装备给宝可梦。一次性消耗品",
+            "de": "Under wraps. Use to assign this particle to a Pokémon. Consumed upon use",
+            "fr": "Under wraps. Use to assign this particle to a Pokémon. Consumed upon use",
+            "it": "Under wraps. Use to assign this particle to a Pokémon. Consumed upon use",
+            "es": "Under wraps. Use to assign this particle to a Pokémon. Consumed upon use",
+            "ja": "Under wraps. Use to assign this particle to a Pokémon. Consumed upon use",
+            "tw": "封存之中。使用即可装备给宝可梦。一次性消耗品"
+        }
+    },
+    "1342": {
+        "name": {
+            "en": "Shiny Sarcophagus Particle Effect",
+            "cn": "闪光灵棺质子",
+            "de": "Shiny Sarcophagus Particle Effect",
+            "fr": "Shiny Sarcophagus Particle Effect",
+            "it": "Shiny Sarcophagus Particle Effect",
+            "es": "Shiny Sarcophagus Particle Effect",
+            "ja": "Shiny Sarcophagus Particle Effect",
+            "tw": "闪光灵棺质子"
+        },
+        "description": {
+            "en": "Under wraps. Use to assign this particle to a Pokémon. Consumed upon use",
+            "cn": "封存之中。使用即可装备给宝可梦。一次性消耗品",
+            "de": "Under wraps. Use to assign this particle to a Pokémon. Consumed upon use",
+            "fr": "Under wraps. Use to assign this particle to a Pokémon. Consumed upon use",
+            "it": "Under wraps. Use to assign this particle to a Pokémon. Consumed upon use",
+            "es": "Under wraps. Use to assign this particle to a Pokémon. Consumed upon use",
+            "ja": "Under wraps. Use to assign this particle to a Pokémon. Consumed upon use",
+            "tw": "封存之中。使用即可装备给宝可梦。一次性消耗品"
+        }
+    },
+    "1904": {
+        "name": {
+            "en": "Mysterious Dusk Ball",
+            "cn": "神秘黑暗球",
+            "de": "Mysterious Dusk Ball",
+            "fr": "Mysterious Dusk Ball",
+            "it": "Mysterious Dusk Ball",
+            "es": "Mysterious Dusk Ball",
+            "ja": "Mysterious Dusk Ball",
+            "tw": "神秘黑暗球"
+        },
+        "description": {
+            "en": "A mysterious Dusk Ball which contains an unknown reward. It has a high base chance to contain a Shiny Pokémon (1/6,000). The Shiny rate increases by 15% during the 2026 Halloween Event. Exclusive to Halloween 2026",
+            "cn": "装着未知奖励的神秘黑暗球。1/6000基础闪率开出闪光宝可梦。闪率在2026万圣节期间增加15%。2026万圣节特有",
+            "de": "A mysterious Dusk Ball which contains an unknown reward. It has a high base chance to contain a Shiny Pokémon (1/6,000). The Shiny rate increases by 15% during the 2026 Halloween Event. Exclusive to Halloween 2026",
+            "fr": "A mysterious Dusk Ball which contains an unknown reward. It has a high base chance to contain a Shiny Pokémon (1/6,000). The Shiny rate increases by 15% during the 2026 Halloween Event. Exclusive to Halloween 2026",
+            "it": "A mysterious Dusk Ball which contains an unknown reward. It has a high base chance to contain a Shiny Pokémon (1/6,000). The Shiny rate increases by 15% during the 2026 Halloween Event. Exclusive to Halloween 2026",
+            "es": "A mysterious Dusk Ball which contains an unknown reward. It has a high base chance to contain a Shiny Pokémon (1/6,000). The Shiny rate increases by 15% during the 2026 Halloween Event. Exclusive to Halloween 2026",
+            "ja": "A mysterious Dusk Ball which contains an unknown reward. It has a high base chance to contain a Shiny Pokémon (1/6,000). The Shiny rate increases by 15% during the 2026 Halloween Event. Exclusive to Halloween 2026",
+            "tw": "装着未知奖励的神秘黑暗球。1/6000基础闪率开出闪光宝可梦。闪率在2026万圣节期间增加15%。2026万圣节特有"
+        }
+    },
+    "1905": {
+        "name": {
+            "en": "Goodie Bag",
+            "cn": "万圣节礼袋",
+            "de": "Goodie Bag",
+            "fr": "Goodie Bag",
+            "it": "Goodie Bag",
+            "es": "Goodie Bag",
+            "ja": "Goodie Bag",
+            "tw": "万圣节礼袋"
+        },
+        "description": {
+            "en": "A scary looking goodie bag which contains an unknown reward. May contain exclusive items for Halloween 2026. Use to open",
+            "cn": "装着神秘奖励的惊悚礼袋。可能含有2026万圣节独家物品。使用后打开",
+            "de": "A scary looking goodie bag which contains an unknown reward. May contain exclusive items for Halloween 2026. Use to open",
+            "fr": "A scary looking goodie bag which contains an unknown reward. May contain exclusive items for Halloween 2026. Use to open",
+            "it": "A scary looking goodie bag which contains an unknown reward. May contain exclusive items for Halloween 2026. Use to open",
+            "es": "A scary looking goodie bag which contains an unknown reward. May contain exclusive items for Halloween 2026. Use to open",
+            "ja": "A scary looking goodie bag which contains an unknown reward. May contain exclusive items for Halloween 2026. Use to open",
+            "tw": "装着神秘奖励的惊悚礼袋。可能含有2026万圣节独家物品。使用后打开"
+        }
+    },
+    "1906": {
+        "name": {
+            "en": "Pumpking Goodie Bag",
+            "cn": "南瓜王礼袋",
+            "de": "Pumpking Goodie Bag",
+            "fr": "Pumpking Goodie Bag",
+            "it": "Pumpking Goodie Bag",
+            "es": "Pumpking Goodie Bag",
+            "ja": "Pumpking Goodie Bag",
+            "tw": "南瓜王礼袋"
+        },
+        "description": {
+            "en": "A scary looking goodie bag which contains an unknown reward. May contain exclusive items for Halloween 2026. Use to open",
+            "cn": "装着神秘奖励的惊悚礼袋。可能含有2026万圣节独家物品。使用后打开",
+            "de": "A scary looking goodie bag which contains an unknown reward. May contain exclusive items for Halloween 2026. Use to open",
+            "fr": "A scary looking goodie bag which contains an unknown reward. May contain exclusive items for Halloween 2026. Use to open",
+            "it": "A scary looking goodie bag which contains an unknown reward. May contain exclusive items for Halloween 2026. Use to open",
+            "es": "A scary looking goodie bag which contains an unknown reward. May contain exclusive items for Halloween 2026. Use to open",
+            "ja": "A scary looking goodie bag which contains an unknown reward. May contain exclusive items for Halloween 2026. Use to open",
+            "tw": "装着神秘奖励的惊悚礼袋。可能含有2026万圣节独家物品。使用后打开"
+        }
+    },
+    "1907": {
+        "name": {
+            "en": "Halloween Mystery Box",
+            "cn": "万圣神秘盒子",
+            "de": "Halloween Mystery Box",
+            "fr": "Halloween Mystery Box",
+            "it": "Halloween Mystery Box",
+            "es": "Halloween Mystery Box",
+            "ja": "Halloween Mystery Box",
+            "tw": "万圣神秘盒子"
+        },
+        "description": {
+            "en": "A strange box which contains an unknown reward. May contain exclusive items for Halloween 2026. Use to open",
+            "cn": "装着未知奖励的神秘的箱子。可能含有2026万圣节独家物品。使用后打开",
+            "de": "A strange box which contains an unknown reward. May contain exclusive items for Halloween 2026. Use to open",
+            "fr": "A strange box which contains an unknown reward. May contain exclusive items for Halloween 2026. Use to open",
+            "it": "A strange box which contains an unknown reward. May contain exclusive items for Halloween 2026. Use to open",
+            "es": "A strange box which contains an unknown reward. May contain exclusive items for Halloween 2026. Use to open",
+            "ja": "A strange box which contains an unknown reward. May contain exclusive items for Halloween 2026. Use to open",
+            "tw": "装着未知奖励的神秘的箱子。可能含有2026万圣节独家物品。使用后打开"
+        }
+    },
+    "2568": {
+        "name": {
+            "en": "Banshee Hair",
+            "cn": "报丧女妖发",
+            "de": "Banshee Hair",
+            "fr": "Banshee Hair",
+            "it": "Banshee Hair",
+            "es": "Banshee Hair",
+            "ja": "Banshee Hair",
+            "tw": "报丧女妖发"
+        },
+        "description": {
+            "en": "A cosmetic item which can be used to modify your appearance",
+            "cn": "改变角色外貌的道具",
+            "de": "A cosmetic item which can be used to modify your appearance",
+            "fr": "A cosmetic item which can be used to modify your appearance",
+            "it": "A cosmetic item which can be used to modify your appearance",
+            "es": "A cosmetic item which can be used to modify your appearance",
+            "ja": "A cosmetic item which can be used to modify your appearance",
+            "tw": "改变角色外貌的道具"
+        }
+    },
+    "2569": {
+        "name": {
+            "en": "Evil Eye Flow",
+            "cn": "邪眼飘逸",
+            "de": "Evil Eye Flow",
+            "fr": "Evil Eye Flow",
+            "it": "Evil Eye Flow",
+            "es": "Evil Eye Flow",
+            "ja": "Evil Eye Flow",
+            "tw": "邪眼飘逸"
+        },
+        "description": {
+            "en": "A cosmetic item which can be used to modify your appearance",
+            "cn": "改变角色外貌的道具",
+            "de": "A cosmetic item which can be used to modify your appearance",
+            "fr": "A cosmetic item which can be used to modify your appearance",
+            "it": "A cosmetic item which can be used to modify your appearance",
+            "es": "A cosmetic item which can be used to modify your appearance",
+            "ja": "A cosmetic item which can be used to modify your appearance",
+            "tw": "改变角色外貌的道具"
+        }
+    },
+    "2570": {
+        "name": {
+            "en": "Sorceror's Hair & Eyeband",
+            "cn": "咒术长发与眼罩",
+            "de": "Sorceror's Hair & Eyeband",
+            "fr": "Sorceror's Hair & Eyeband",
+            "it": "Sorceror's Hair & Eyeband",
+            "es": "Sorceror's Hair & Eyeband",
+            "ja": "Sorceror's Hair & Eyeband",
+            "tw": "咒术长发与眼罩"
+        },
+        "description": {
+            "en": "A cosmetic item which can be used to modify your appearance",
+            "cn": "改变角色外貌的道具",
+            "de": "A cosmetic item which can be used to modify your appearance",
+            "fr": "A cosmetic item which can be used to modify your appearance",
+            "it": "A cosmetic item which can be used to modify your appearance",
+            "es": "A cosmetic item which can be used to modify your appearance",
+            "ja": "A cosmetic item which can be used to modify your appearance",
+            "tw": "改变角色外貌的道具"
+        }
+    },
+    "3391": {
+        "name": {
+            "en": "Floating Hitodama",
+            "cn": "幽魂火",
+            "de": "Floating Hitodama",
+            "fr": "Floating Hitodama",
+            "it": "Floating Hitodama",
+            "es": "Floating Hitodama",
+            "ja": "Floating Hitodama",
+            "tw": "幽魂火"
+        },
+        "description": {
+            "en": "A cosmetic item which can be used to modify your appearance",
+            "cn": "改变角色外貌的道具",
+            "de": "A cosmetic item which can be used to modify your appearance",
+            "fr": "A cosmetic item which can be used to modify your appearance",
+            "it": "A cosmetic item which can be used to modify your appearance",
+            "es": "A cosmetic item which can be used to modify your appearance",
+            "ja": "A cosmetic item which can be used to modify your appearance",
+            "tw": "改变角色外貌的道具"
+        }
+    },
+    "3726": {
+        "name": {
+            "en": "Catrina Dress",
+            "cn": "卡特里娜裙",
+            "de": "Catrina Dress",
+            "fr": "Catrina Dress",
+            "it": "Catrina Dress",
+            "es": "Catrina Dress",
+            "ja": "Catrina Dress",
+            "tw": "卡特里娜裙"
+        },
+        "description": {
+            "en": "A cosmetic item which can be used to modify your appearance",
+            "cn": "改变角色外貌的道具",
+            "de": "A cosmetic item which can be used to modify your appearance",
+            "fr": "A cosmetic item which can be used to modify your appearance",
+            "it": "A cosmetic item which can be used to modify your appearance",
+            "es": "A cosmetic item which can be used to modify your appearance",
+            "ja": "A cosmetic item which can be used to modify your appearance",
+            "tw": "改变角色外貌的道具"
+        }
+    },
+    "3728": {
+        "name": {
+            "en": "Teddy Bear Costume",
+            "cn": "泰迪熊装",
+            "de": "Teddy Bear Costume",
+            "fr": "Teddy Bear Costume",
+            "it": "Teddy Bear Costume",
+            "es": "Teddy Bear Costume",
+            "ja": "Teddy Bear Costume",
+            "tw": "泰迪熊装"
+        },
+        "description": {
+            "en": "A cosmetic item which can be used to modify your appearance",
+            "cn": "改变角色外貌的道具",
+            "de": "A cosmetic item which can be used to modify your appearance",
+            "fr": "A cosmetic item which can be used to modify your appearance",
+            "it": "A cosmetic item which can be used to modify your appearance",
+            "es": "A cosmetic item which can be used to modify your appearance",
+            "ja": "A cosmetic item which can be used to modify your appearance",
+            "tw": "改变角色外貌的道具"
+        }
+    },
+    "3729": {
+        "name": {
+            "en": "Evil Eye Cloak",
+            "cn": "邪眼袍",
+            "de": "Evil Eye Cloak",
+            "fr": "Evil Eye Cloak",
+            "it": "Evil Eye Cloak",
+            "es": "Evil Eye Cloak",
+            "ja": "Evil Eye Cloak",
+            "tw": "邪眼袍"
+        },
+        "description": {
+            "en": "A cosmetic item which can be used to modify your appearance",
+            "cn": "改变角色外貌的道具",
+            "de": "A cosmetic item which can be used to modify your appearance",
+            "fr": "A cosmetic item which can be used to modify your appearance",
+            "it": "A cosmetic item which can be used to modify your appearance",
+            "es": "A cosmetic item which can be used to modify your appearance",
+            "ja": "A cosmetic item which can be used to modify your appearance",
+            "tw": "改变角色外貌的道具"
+        }
+    },
+    "3813": {
+        "name": {
+            "en": "Catrina Fan",
+            "cn": "卡特里娜扇",
+            "de": "Catrina Fan",
+            "fr": "Catrina Fan",
+            "it": "Catrina Fan",
+            "es": "Catrina Fan",
+            "ja": "Catrina Fan",
+            "tw": "卡特里娜扇"
+        },
+        "description": {
+            "en": "A cosmetic item which can be used to modify your appearance",
+            "cn": "改变角色外貌的道具",
+            "de": "A cosmetic item which can be used to modify your appearance",
+            "fr": "A cosmetic item which can be used to modify your appearance",
+            "it": "A cosmetic item which can be used to modify your appearance",
+            "es": "A cosmetic item which can be used to modify your appearance",
+            "ja": "A cosmetic item which can be used to modify your appearance",
+            "tw": "改变角色外貌的道具"
+        }
+    },
+    "4729": {
+        "name": {
+            "en": "Dragon King's Head",
+            "cn": "龙王头",
+            "de": "Dragon King's Head",
+            "fr": "Dragon King's Head",
+            "it": "Dragon King's Head",
+            "es": "Dragon King's Head",
+            "ja": "Dragon King's Head",
+            "tw": "龙王头"
+        },
+        "description": {
+            "en": "A cosmetic item which can be used to modify your appearance",
+            "cn": "改变角色外貌的道具",
+            "de": "A cosmetic item which can be used to modify your appearance",
+            "fr": "A cosmetic item which can be used to modify your appearance",
+            "it": "A cosmetic item which can be used to modify your appearance",
+            "es": "A cosmetic item which can be used to modify your appearance",
+            "ja": "A cosmetic item which can be used to modify your appearance",
+            "tw": "改变角色外貌的道具"
+        }
+    },
+    "4733": {
+        "name": {
+            "en": "Corvid Helmet",
+            "cn": "乌鸦头盔",
+            "de": "Corvid Helmet",
+            "fr": "Corvid Helmet",
+            "it": "Corvid Helmet",
+            "es": "Corvid Helmet",
+            "ja": "Corvid Helmet",
+            "tw": "乌鸦头盔"
+        },
+        "description": {
+            "en": "A cosmetic item which can be used to modify your appearance",
+            "cn": "改变角色外貌的道具",
+            "de": "A cosmetic item which can be used to modify your appearance",
+            "fr": "A cosmetic item which can be used to modify your appearance",
+            "it": "A cosmetic item which can be used to modify your appearance",
+            "es": "A cosmetic item which can be used to modify your appearance",
+            "ja": "A cosmetic item which can be used to modify your appearance",
+            "tw": "改变角色外貌的道具"
+        }
+    },
+    "4734": {
+        "name": {
+            "en": "Goodnight Bear",
+            "cn": "晚安熊",
+            "de": "Goodnight Bear",
+            "fr": "Goodnight Bear",
+            "it": "Goodnight Bear",
+            "es": "Goodnight Bear",
+            "ja": "Goodnight Bear",
+            "tw": "晚安熊"
+        },
+        "description": {
+            "en": "A cosmetic item which can be used to modify your appearance",
+            "cn": "改变角色外貌的道具",
+            "de": "A cosmetic item which can be used to modify your appearance",
+            "fr": "A cosmetic item which can be used to modify your appearance",
+            "it": "A cosmetic item which can be used to modify your appearance",
+            "es": "A cosmetic item which can be used to modify your appearance",
+            "ja": "A cosmetic item which can be used to modify your appearance",
+            "tw": "改变角色外貌的道具"
+        }
+    },
+    "4735": {
+        "name": {
+            "en": "Bedtime Bunny",
+            "cn": "睡前兔",
+            "de": "Bedtime Bunny",
+            "fr": "Bedtime Bunny",
+            "it": "Bedtime Bunny",
+            "es": "Bedtime Bunny",
+            "ja": "Bedtime Bunny",
+            "tw": "睡前兔"
+        },
+        "description": {
+            "en": "A cosmetic item which can be used to modify your appearance",
+            "cn": "改变角色外貌的道具",
+            "de": "A cosmetic item which can be used to modify your appearance",
+            "fr": "A cosmetic item which can be used to modify your appearance",
+            "it": "A cosmetic item which can be used to modify your appearance",
+            "es": "A cosmetic item which can be used to modify your appearance",
+            "ja": "A cosmetic item which can be used to modify your appearance",
+            "tw": "改变角色外貌的道具"
+        }
+    },
+    "4736": {
+        "name": {
+            "en": "Cozy Chick",
+            "cn": "萌萌鸡",
+            "de": "Cozy Chick",
+            "fr": "Cozy Chick",
+            "it": "Cozy Chick",
+            "es": "Cozy Chick",
+            "ja": "Cozy Chick",
+            "tw": "萌萌鸡"
+        },
+        "description": {
+            "en": "A cosmetic item which can be used to modify your appearance",
+            "cn": "改变角色外貌的道具",
+            "de": "A cosmetic item which can be used to modify your appearance",
+            "fr": "A cosmetic item which can be used to modify your appearance",
+            "it": "A cosmetic item which can be used to modify your appearance",
+            "es": "A cosmetic item which can be used to modify your appearance",
+            "ja": "A cosmetic item which can be used to modify your appearance",
+            "tw": "改变角色外貌的道具"
+        }
+    },
+    "4737": {
+        "name": {
+            "en": "Snuggle Fox",
+            "cn": "抱抱狐",
+            "de": "Snuggle Fox",
+            "fr": "Snuggle Fox",
+            "it": "Snuggle Fox",
+            "es": "Snuggle Fox",
+            "ja": "Snuggle Fox",
+            "tw": "抱抱狐"
+        },
+        "description": {
+            "en": "A cosmetic item which can be used to modify your appearance",
+            "cn": "改变角色外貌的道具",
+            "de": "A cosmetic item which can be used to modify your appearance",
+            "fr": "A cosmetic item which can be used to modify your appearance",
+            "it": "A cosmetic item which can be used to modify your appearance",
+            "es": "A cosmetic item which can be used to modify your appearance",
+            "ja": "A cosmetic item which can be used to modify your appearance",
+            "tw": "改变角色外貌的道具"
+        }
+    },
+    "4738": {
+        "name": {
+            "en": "Painted Skull",
+            "cn": "彩绘骷髅",
+            "de": "Painted Skull",
+            "fr": "Painted Skull",
+            "it": "Painted Skull",
+            "es": "Painted Skull",
+            "ja": "Painted Skull",
+            "tw": "彩绘骷髅"
+        },
+        "description": {
+            "en": "A cosmetic item which can be used to modify your appearance",
+            "cn": "改变角色外貌的道具",
+            "de": "A cosmetic item which can be used to modify your appearance",
+            "fr": "A cosmetic item which can be used to modify your appearance",
+            "it": "A cosmetic item which can be used to modify your appearance",
+            "es": "A cosmetic item which can be used to modify your appearance",
+            "ja": "A cosmetic item which can be used to modify your appearance",
+            "tw": "改变角色外貌的道具"
+        }
+    },
+    "4739": {
+        "name": {
+            "en": "Novelty Axe",
+            "cn": "搞怪战斧",
+            "de": "Novelty Axe",
+            "fr": "Novelty Axe",
+            "it": "Novelty Axe",
+            "es": "Novelty Axe",
+            "ja": "Novelty Axe",
+            "tw": "搞怪战斧"
+        },
+        "description": {
+            "en": "A cosmetic item which can be used to modify your appearance",
+            "cn": "改变角色外貌的道具",
+            "de": "A cosmetic item which can be used to modify your appearance",
+            "fr": "A cosmetic item which can be used to modify your appearance",
+            "it": "A cosmetic item which can be used to modify your appearance",
+            "es": "A cosmetic item which can be used to modify your appearance",
+            "ja": "A cosmetic item which can be used to modify your appearance",
+            "tw": "改变角色外貌的道具"
+        }
+    },
+    "4740": {
+        "name": {
+            "en": "Novelty Arrow",
+            "cn": "搞怪箭矢",
+            "de": "Novelty Arrow",
+            "fr": "Novelty Arrow",
+            "it": "Novelty Arrow",
+            "es": "Novelty Arrow",
+            "ja": "Novelty Arrow",
+            "tw": "搞怪箭矢"
+        },
+        "description": {
+            "en": "A cosmetic item which can be used to modify your appearance",
+            "cn": "改变角色外貌的道具",
+            "de": "A cosmetic item which can be used to modify your appearance",
+            "fr": "A cosmetic item which can be used to modify your appearance",
+            "it": "A cosmetic item which can be used to modify your appearance",
+            "es": "A cosmetic item which can be used to modify your appearance",
+            "ja": "A cosmetic item which can be used to modify your appearance",
+            "tw": "改变角色外貌的道具"
+        }
+    },
+    "4741": {
+        "name": {
+            "en": "Eerie Mask",
+            "cn": "怪异面具",
+            "de": "Eerie Mask",
+            "fr": "Eerie Mask",
+            "it": "Eerie Mask",
+            "es": "Eerie Mask",
+            "ja": "Eerie Mask",
+            "tw": "怪异面具"
+        },
+        "description": {
+            "en": "A cosmetic item which can be used to modify your appearance",
+            "cn": "改变角色外貌的道具",
+            "de": "A cosmetic item which can be used to modify your appearance",
+            "fr": "A cosmetic item which can be used to modify your appearance",
+            "it": "A cosmetic item which can be used to modify your appearance",
+            "es": "A cosmetic item which can be used to modify your appearance",
+            "ja": "A cosmetic item which can be used to modify your appearance",
+            "tw": "改变角色外貌的道具"
+        }
+    },
+    "4742": {
+        "name": {
+            "en": "Catrina Hat",
+            "cn": "卡特里娜帽",
+            "de": "Catrina Hat",
+            "fr": "Catrina Hat",
+            "it": "Catrina Hat",
+            "es": "Catrina Hat",
+            "ja": "Catrina Hat",
+            "tw": "卡特里娜帽"
+        },
+        "description": {
+            "en": "A cosmetic item which can be used to modify your appearance",
+            "cn": "改变角色外貌的道具",
+            "de": "A cosmetic item which can be used to modify your appearance",
+            "fr": "A cosmetic item which can be used to modify your appearance",
+            "it": "A cosmetic item which can be used to modify your appearance",
+            "es": "A cosmetic item which can be used to modify your appearance",
+            "ja": "A cosmetic item which can be used to modify your appearance",
+            "tw": "改变角色外貌的道具"
+        }
+    },
+    "4743": {
+        "name": {
+            "en": "Candle Top Hat",
+            "cn": "烛顶帽",
+            "de": "Candle Top Hat",
+            "fr": "Candle Top Hat",
+            "it": "Candle Top Hat",
+            "es": "Candle Top Hat",
+            "ja": "Candle Top Hat",
+            "tw": "烛顶帽"
+        },
+        "description": {
+            "en": "A cosmetic item which can be used to modify your appearance",
+            "cn": "改变角色外貌的道具",
+            "de": "A cosmetic item which can be used to modify your appearance",
+            "fr": "A cosmetic item which can be used to modify your appearance",
+            "it": "A cosmetic item which can be used to modify your appearance",
+            "es": "A cosmetic item which can be used to modify your appearance",
+            "ja": "A cosmetic item which can be used to modify your appearance",
+            "tw": "改变角色外貌的道具"
+        }
+    },
+    "4744": {
+        "name": {
+            "en": "Teddy Bear Hood",
+            "cn": "泰迪熊兜帽",
+            "de": "Teddy Bear Hood",
+            "fr": "Teddy Bear Hood",
+            "it": "Teddy Bear Hood",
+            "es": "Teddy Bear Hood",
+            "ja": "Teddy Bear Hood",
+            "tw": "泰迪熊兜帽"
+        },
+        "description": {
+            "en": "A cosmetic item which can be used to modify your appearance",
+            "cn": "改变角色外貌的道具",
+            "de": "A cosmetic item which can be used to modify your appearance",
+            "fr": "A cosmetic item which can be used to modify your appearance",
+            "it": "A cosmetic item which can be used to modify your appearance",
+            "es": "A cosmetic item which can be used to modify your appearance",
+            "ja": "A cosmetic item which can be used to modify your appearance",
+            "tw": "改变角色外貌的道具"
+        }
+    },
+    "4745": {
+        "name": {
+            "en": "Tower Ghost",
+            "cn": "塔灵",
+            "de": "Tower Ghost",
+            "fr": "Tower Ghost",
+            "it": "Tower Ghost",
+            "es": "Tower Ghost",
+            "ja": "Tower Ghost",
+            "tw": "塔灵"
+        },
+        "description": {
+            "en": "A cosmetic item which can be used to modify your appearance",
+            "cn": "改变角色外貌的道具",
+            "de": "A cosmetic item which can be used to modify your appearance",
+            "fr": "A cosmetic item which can be used to modify your appearance",
+            "it": "A cosmetic item which can be used to modify your appearance",
+            "es": "A cosmetic item which can be used to modify your appearance",
+            "ja": "A cosmetic item which can be used to modify your appearance",
+            "tw": "改变角色外貌的道具"
+        }
+    },
+    "4746": {
+        "name": {
+            "en": "TV Head",
+            "cn": "电视头",
+            "de": "TV Head",
+            "fr": "TV Head",
+            "it": "TV Head",
+            "es": "TV Head",
+            "ja": "TV Head",
+            "tw": "电视头"
         },
         "description": {
             "en": "A cosmetic item which can be used to modify your appearance",
